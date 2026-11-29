@@ -6,7 +6,14 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-11-29 · 每日更新：无新案例，新增 11 月 28/29 日招聘快照（open-fde.ai 1,703/549、Top FDE Jobs 1,230/477、Kernavique 本周新岗 13 个）与 NHS 合同延期一条行业动向，附本周回顾，今日头条仍为 iFood，案例仍 55</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-11-29-105</guid>
+<pubDate>Sun, 29 Nov 2026 09:09:00 +0800</pubDate>
+<description>每日更新：今日无新案例，仅刷新招聘快照并补录一条行业动向——首页「今日快讯」新增 2026-11-28/29 招聘快照小节 [转]：open-fde.ai 招聘页快照仍为 2026-11-28（未刷新），1,703 个在招岗位 / 549 家公司，与昨日记录相同（分公司 Databricks 121、Palantir 91、Wonderful 58、OpenAI 45）；Top FDE Jobs 截至 2026-11-29 为 1,230 个在招岗位 / 477 家公司（较昨日 1,238 / 484 微降），近 7 天新增 65 个（分公司 OpenAI 85、Palantir 78、Databricks 46），美国 FDE 中位基本工资 $200K、中段 $165K–$239K（716 个带美元薪酬的岗位、330 家公司）；Kernavique「本周新出现岗位」：截至 11 月 28 日的 7 天里 13 个美国岗位首次出现、7 家雇主，新岗亮点为 Intercom 高级总监级前沿部署工程 $350,000–$390,000（11 月 27 日）、Intercom 前沿部署工程师 $180,000–$237,000（11 月 25 日）、Datadog 实施服务前沿部署工程经理 $180,000–$240,000（11 月 24 日），其 11 月市场报告本身仍为 11 月 28 日读数 299 岗 / 65 家雇主、与昨日记录相同；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录）；三站口径不同（open-fde.ai 含相邻头衔、全球，Kernavique 仅美国、标题含 forward deployed），数字不可混比。「FDE 真实案例」一步的行业动向补录一条 [转]（2026-11-16）：英国政府决定不触发 2027 年提前终止条款，Palantir 承建的 NHS 联邦数据平台（FDP）合同延至 2029 年 3 月（合同最高 £330m、2023 年授予；替代平台采购 2027 年下半年启动、约 18 个月；BBC、The Register、Guardian 多家报道说法一致）。本周回顾：本周（11 月 23–29 日）新增 Richpanel、Carvana、iFood、Clay 四个官方案例，案例总数 51 → 55，分享卡已更新为 55 案例版，头条现为 iFood；每日招聘快照持续更新，open-fde.ai 1,703 岗、Top FDE Jobs 1,230 岗。今日头条仍为 iFood，案例总数仍 55，未改动案例库与任何计数文案</description>
+</item>
 <item>
 <title>2026-11-28 · 每日更新：今日无新案例，仅刷新招聘快照</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
