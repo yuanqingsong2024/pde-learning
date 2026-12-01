@@ -6,7 +6,14 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-01 · 每日更新：新增官方案例 Netomi，今日头条换为 Netomi，新增 11 月 30 日 / 12 月 1 日招聘快照（Top FDE Jobs 1,218/475、Kernavique 11 月最终读数 298/65、本周新岗 15 个），案例 55 → 56</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-01-208</guid>
+<pubDate>Tue, 01 Dec 2026 09:09:00 +0800</pubDate>
+<description>每日更新：① 「FDE 真实案例」一步新增 1 个官方案例——Netomi（OpenAI 官方客户故事，2026-11-30，《Netomi unlocks the agentic web for the enterprise》：Netomi 为全球企业打造智能体数字体验平台 ADX Studio，用 OpenAI 模型让品牌网站与 App 随访客实时自适应；三项技术突破——流式智能体架构、图结构数字世界模型（可达数百万节点、数千万连接）、预推理（primed reasoning，访客到达前先推理品牌产品 / 内容 / 政策 / 动作的适配关系）；另用 GPT Live 支持站内语音交互、Intelligent UI 渲染可交互元素；效果数字未公开，原文未给出量化指标，卡片中已注明「未公开」），内容为厂商 / 客户自述、未经独立审计。② 首页资讯流新增 Netomi 案例条目，今日头条换为 Netomi（2026-11-30 最新 OpenAI 客户故事），iFood 改回普通条目。③ 今日快讯在列表顶部新增 2026-11-30/12-01 招聘快照小节 [转]：open-fde.ai 快照仍为 11 月 29 日、1,701 个在招岗位 / 549 家公司，未刷新；Top FDE Jobs 截至 2026-12-01 为 1,218 个在招岗位 / 475 家公司（较 11 月 30 日的 1,234 / 479 微降），近 7 天新增 28 个，美国 FDE 中位基本工资 $200K、中段 $166K–$239K（713 个带美元薪酬的岗位、328 家公司）；Kernavique 11 月市场报告最终读数（2026-11-30）：298 个美国岗位 / 65 家雇主，258 个公布薪酬带、最低 $93,000、最高 $445,000，招得最多 Databricks 64、Palantir 47、OpenAI 21，本月新出现 19 个岗位，技能词 Python 204、AI 智能体 171、API 136、评测 134，61 个岗位提到安全许可；Kernavique 本周新岗更新至 11 月 30 日：7 天里 15 个美国岗位首次出现、8 家雇主，11 月 30 日新增 Anduril 前沿部署工程师（生产技术，罗利）、Anduril 前沿部署软件工程师（互联作战，需现役安全许可，$144,000–$219,000，安克雷奇）、C3 AI 高级前沿部署工程师（$152,000–$180,000，红木城），另有 11 月 27 日 Databricks 初级前沿部署工程师（山景城）；Kernavique 只计美国、标题含 forward deployed 的岗位，与 open-fde.ai、Top FDE Jobs 口径不同、数字不可混比；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录，面试记录 206 条）。④ 首页及全站案例计数 55 → 56（FDE 案例卡片 48 → 49 张，新案例同步进入每日轮换池与案例库）；分享卡 og-card.png 图面仍印「55 个案例」，与站内现态计数暂不一致，本次不重做，站内嵌卡图的 alt 文案已同步改为 56 个案例，重做分享卡需用户批准</description>
+</item>
 <item>
 <title>2026-11-30 · 每日更新：无新案例，新增 11 月 29/30 日招聘快照（open-fde.ai 1,701/549、Top FDE Jobs 1,234/479、Kernavique 仍为 11 月 29 日读数），今日头条仍为 iFood，案例仍 55</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
