@@ -6,7 +6,14 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 01 Dec 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-02 · 每日更新：无新案例，今日头条换成 OpenAI × AWS 联合前沿部署工程计划 [官]，行业动向新增 Palantir 与意大利药企 FIS 签五年合作 [转]，新增 12 月 1/2 日招聘快照（open-fde.ai 1,687/545、Top FDE Jobs 1,196/465、Kernavique 仍为 11 月 30 日读数），案例仍 56</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-02-417</guid>
+<pubDate>Wed, 02 Dec 2026 09:09:00 +0800</pubDate>
+<description>每日更新：今日无新案例，案例总数仍 56——① 首页资讯流新增 1 条行业条目 [官] 并换今日头条：OpenAI × AWS 联合前沿部署工程计划（OpenAI 官网博客，2026-12-01：AWS 与 OpenAI 宣布联合工程计划，称是首家云厂商与 AI 实验室联合在客户自有环境内派驻并交付前沿部署工程；AWS、OpenAI 与 OpenAI Deployment Company 三方的 FDE 将与客户并肩工作，在客户自己的 AWS 环境、用客户的数据与系统把 AI 投入生产；同篇还提到 GPT-6 Cyber 经 Daybreak 上线 Amazon Bedrock、摩根大通把 OpenAI Cyber 模型用于 Bedrock 上的红队与渗透测试、向符合条件的 AWS 客户提供总计最高 2,500 万美元的 OpenAI 资助 AWS 额度，每家 5 万美元、2027 年 3 月 31 日到期），今日头条由 Netomi 换为该条，Netomi 改回普通条目。② 行业动向新增 1 条 [转]：Palantir 与意大利药企 FIS 签五年合作（Business Wire 官方通稿，2026-12-01，另经 Unite.AI、Seeking Alpha、RuntimeWire 多家报道交叉核对：FIS 将在研发与生产规划中部署 Palantir Foundry 与 AIP，此前已做聚焦研发与生产规划的 bootcamp，合作覆盖 FIS 的工业运营；效果数字未公开），同步写入首页资讯流（行业分类）与「FDE 真实案例」一步的行业动向列表。③ 今日快讯在列表顶部新增 2026-12-01/02 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-12-01，1,687 个在招岗位 / 545 家公司（较 11 月 29 日快照的 1,701 / 549 微降；分公司 Databricks 122、Palantir 87、Wonderful 54、OpenAI 44；Databricks 2026-11-30 新发 Deployment Strategist, FDE 岗）；Top FDE Jobs 截至 2026-12-02 为 1,196 个在招岗位 / 465 家公司，近 7 天新增 20 个（较 12 月 1 日的 1,218 / 475、近 7 天 28 微降；分公司 OpenAI 81、Palantir 77、Databricks 47；美国 FDE 中位基本工资 $200K，中段 $166K–$239K）；Kernavique 本周新岗页与 11 月市场报告仍为 11 月 30 日读数、未更新（15 个美国岗位首次出现、8 家雇主；298 个在招岗位、65 家雇主），12 月市场报告页尚未上线；Glassdoor Palantir FDE 面试信号无新变化（难度 3.4/5、61% 正面、平均约 28 天、151 条记录）；三站口径不同、数字不可混比。未改动案例库与任何计数文案；分享卡 og-card.png 图面仍印「55 个案例」，本次不重做</description>
+</item>
 <item>
 <title>2026-12-01 · 每日更新：新增官方案例 Netomi，今日头条换为 Netomi，新增 11 月 30 日 / 12 月 1 日招聘快照（Top FDE Jobs 1,218/475、Kernavique 11 月最终读数 298/65、本周新岗 15 个），案例 55 → 56</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
