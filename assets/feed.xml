@@ -6,7 +6,14 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-04 · 每日更新：新增官方案例 Intuit NightFalcon，今日头条换成 Intuit，新增 12 月 3/4 日招聘快照（open-fde.ai 1,660/539、Top FDE Jobs 1,211/478、Kernavique 12 月市场报告 12 月 3 日读数 298/64、本周新岗 13 个），案例 58 → 59</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-04-318</guid>
+<pubDate>Fri, 04 Dec 2026 09:09:00 +0800</pubDate>
+<description>每日更新：① 「FDE 真实案例」一步新增 1 个官方案例——Intuit（OpenAI 官方客户故事，2026-12-03：与 OpenAI 联合打造 AI 安全评审系统 NightFalcon，用 Daybreak Red 与 Daybreak Blue 的 OpenAI 模型，跨服务与代码仓库追踪业务工作流中的安全漏洞——授权缺口、过度权限、缺失认证，把每处发现连到它影响的业务流程，给出证据、复现步骤与修复建议；系统已开源，供其他安全团队复用；效果数字为 Intuit 自述、未经独立审计：87% 的发现为已确认并修复的漏洞，其余评估为良性；最常见发现为授权缺口约 3 成、过度权限近 2 成、缺失认证约 1/7）。② 首页资讯流新增 Intuit 案例条目，今日头条换为 Intuit（2026-12-03 最新 OpenAI 客户故事），GoDaddy 改回普通条目。③ 今日快讯在列表顶部新增 2026-12-03/04 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-12-03，1,660 个在招岗位 / 539 家公司（较 12 月 2 日快照的 1,681 / 542 微降；分公司 Databricks 119、Palantir 87、Wonderful 54、OpenAI 46；OpenAI 12 月 2 日新发 FDE - AI Infra - SF 岗 $185K–$300K，Databricks 12 月 2 日新发 Deployment Strategist - AMER Enterprise 岗）；Top FDE Jobs 截至 2026-12-04 为 1,211 个在招岗位 / 478 家公司，近 7 天新增 58 个（分公司 OpenAI 79、Palantir 76、Databricks 40、Deloitte 30、Scale AI 27；美国 FDE 中位基本工资 $200K，中段 $166K–$239K，699 个带美元薪酬的岗位、327 家公司）；Kernavique 12 月市场报告更新至 12 月 3 日读数：298 个美国岗位 / 64 家雇主（与 12 月 2 日读数持平，雇主数 65 → 64；257 个公布薪酬带、最低 $93,000、最高 $445,000；招得最多 Databricks 64、Palantir 47、OpenAI 22；技能词 Python 204、AI 智能体 172、API 136、评测 136；61 个岗位提到安全许可；本月新出现 8 个岗位），本周新岗 7 天里 13 个美国岗位首次出现、9 家雇主（12 月 3 日新增 Cohere FDE Inference $240,000–$415,000、OpenAI FDE - AI Infra - SF $185,000–$300,000、OpenAI Learning Specialist, Forward-Deployed Engineering $207,000–$230,000、Intercom 高级 FDE 产品经理 ×2、Pylon 首席 FDE 产品经理）；Glassdoor Palantir FDE 面试信号无新变化（难度 3.4/5、61% 正面、平均约 28 天、151 条记录）；三站口径不同、数字不可混比。④ 首页及全站案例计数 58 → 59（FDE 案例卡片 51 → 52 张，新案例同步进入每日轮换池与案例库）；分享卡 og-card.png 图面仍印「55 个案例」，本次不重做，站内嵌卡图的 alt 文案已同步改为 59 个案例</description>
+</item>
 <item>
 <title>2026-12-03 · 每日更新：新增官方案例 GoDaddy、Momentic，今日头条换成 GoDaddy，行业动向新增 OpenAI 与 Salesforce 扩大合作 [官]，新增 12 月 2/3 日招聘快照（open-fde.ai 1,681/542、Top FDE Jobs 1,207/477、Kernavique 12 月市场报告上线 298/65），案例 56 → 58</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
