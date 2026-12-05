@@ -6,7 +6,14 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-05 · 每日更新：新增官方案例 Sierra（Codex 2 天完成季度级 RBAC 改造），今日头条换成 Sierra，新增 12 月 4/5 日招聘快照（open-fde.ai 1,659/536、Top FDE Jobs 1,214/476、Kernavique 12 月市场报告 12 月 4 日读数 283/64、本周新岗 20 个），案例 59 → 60</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-05-427</guid>
+<pubDate>Sat, 05 Dec 2026 09:09:00 +0800</pubDate>
+<description>每日更新：① 「FDE 真实案例」一步新增 1 个官方案例——Sierra（OpenAI 官方客户故事，2026-12-04：Sierra 为 DIRECTV、Rocket Mortgage 等客户做 AI 客服智能体；内部用 Codex 搭建员工 AI 平台 Pinecone，接入 Codex agent harness、一周内跑起端到端云端智能体，上线 3 个月后全公司 90% 以上员工在使用；角色权限（RBAC）大改原本预计至少一个季度，用 Codex 2 天完成——100 多个 pull request、5 万行代码、80 个权限，含浏览器工具逐项验证的测试矩阵；Pinecone 还用于会议纪要、代码评审、Slack 消息等日常工作；效果数字为 Sierra / OpenAI 自述、未经独立审计）。② 首页资讯流新增 Sierra 案例条目，今日头条换为 Sierra（2026-12-04 最新 OpenAI 客户故事：内部 AI 平台 Pinecone + Codex 2 天完成季度级权限改造），Intuit 改回普通条目。③ 今日快讯在列表顶部新增 2026-12-04/05 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-12-04，1,659 个在招岗位 / 536 家公司（12 月 3 日快照为 1,660 / 539；分公司 Databricks 101、Palantir 87、Wonderful 54、OpenAI 46；Databricks 2026-12-03 新发 FDE 与 Associate FDE 岗）；Top FDE Jobs 截至 2026-12-05 为 1,214 个在招岗位 / 476 家公司，近 7 天新增 79 个（12 月 4 日为 1,211 / 478、近 7 天 58 个；分公司 OpenAI 80、Palantir 76、Databricks 38、Deloitte 29、Scale AI 26；美国 FDE 中位基本工资 $200K，中段 $166K–$240K，700 个带美元薪酬的岗位、331 家公司；城市纽约 318、旧金山湾区 299、华盛顿特区 110、伦敦 101、芝加哥 67；547 个现场办公、477 个混合、190 个远程）；Kernavique 12 月市场报告更新至 12 月 4 日读数：283 个美国岗位 / 64 家雇主（12 月 3 日读数为 298 / 64；245 个公布薪酬带、最低 $93,000、最高 $445,000；招得最多 Palantir 47、Databricks 44、OpenAI 22；技能词 Python 182、AI 智能体 156、评测 121、API 119；61 个岗位提到安全许可；本月新出现 17 个岗位，12 月 3 日为 8 个），本周新岗更新至 12 月 4 日读数：7 天里 20 个美国岗位首次出现、12 家雇主（12 月 4 日新增 Baseten 工程经理 FDE（LLM 方向）$260,000–$380,000、Databricks FDE（传媒娱乐方向）$152,900–$210,155、Glean 前沿部署产品经理 ×5（各 $170,000–$280,000）、Snowflake 高级 FDE（前沿工程）$200,000–$270,000；12 月 3 日的 Cohere、Intercom、OpenAI、Pylon 六岗已于昨日记入，不重复）；Glassdoor Palantir FDE 面试信号无新变化（难度 3.4/5、61% 正面、平均约 28 天、151 条记录）；三站口径不同、数字不可混比。④ 首页及全站案例计数 59 → 60（FDE 案例卡片 52 → 53 张，新案例同步进入每日轮换池与案例库）；分享卡 og-card.png 图面仍印旧数字，本次不重做，站内嵌卡图的 alt 文案已同步改为 60 个案例</description>
+</item>
 <item>
 <title>2026-12-04 · 每日更新：新增官方案例 Intuit NightFalcon，今日头条换成 Intuit，新增 12 月 3/4 日招聘快照（open-fde.ai 1,660/539、Top FDE Jobs 1,211/478、Kernavique 12 月市场报告 12 月 3 日读数 298/64、本周新岗 13 个），案例 58 → 59</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
