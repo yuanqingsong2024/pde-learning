@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>FDE 转型站 · 更新</title>
+<title>FDE × OPC 转型站 · 更新</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/</link>
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
-<description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
+<description>从全栈开发到前沿部署工程师：每周一案例拆解、周三方法与工具、周五招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-17 · 站点更名「FDE × OPC 转型站」+ OPC 案例新增 10 个（6 → 16），案例总数 76 → 86</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#opc</link>
+<guid isPermaLink="false">fde-2026-12-17-opc-16</guid>
+<pubDate>Thu, 17 Dec 2026 22:09:00 +0800</pubDate>
+<description>站名由「FDE 转型站 · 学习平台」改为「FDE × OPC 转型站 · 案例与资讯」，侧栏、页面标题、分享信息与订阅源同步，历史存档行不改写。「OPC 一人公司」页新增 10 个案例（中国 5 + 国际 5），同规格收录并加「FDE × OPC 对照」，同步进入案例库与轮换池：Fox — Mkdirs / MkSaaS（累计 $117,914 本人年终总结 [官]，TrustMRR Stripe 核验累计约 $110,420、近 30 天约 $970 [转]，买断制单月破 $20K 后回落）；JustAI「小加同学」卢冠男（300 万注册用户、1 万付费商家、营收约 200 万元为早期转述口径 [转]，已从一人扩到全职 4 人 + 实习生）；季煜橙（一人 50+ 款 App、月入近 10 万元为报道口径非审计 [转]）；BibiGPT 吕立青（收入未公开，本人访谈称营收「跟之前打工比还差很远」[官]）；乔向阳（带质疑收录：「年入约 420 万」自述无支付核验，与公开质疑并列 [转]）；Postiz — Nevo David（TrustMRR Stripe 直读 MRR $491,273、14,464 活跃订阅、累计约 $218 万 [转]，自述 solo 未独立核实雇佣情况）；CreativeClaw — Itay Dressler（累计 $563,952、近 30 天 $273,776 为 Polar 核验 [转]，MRR 仅约 $13,370，持续性待观察）；HeadshotPro — Danny Postma（约 $300K/月、约 $3.6M ARR 自述转述未审计 [转]，团队口径有出入并列）；Marc Lou — ShipFast（2025 年自述 $1,032,000 含约 $147K 投资收益、产品收入同比降约 20%，ShipFast 累计 Stripe 核验 $1,273,440、近 30 天仅 $548 [转]）；Stencil AI — Simon Turkovič（TrustMRR 核验 MRR 约 $48.7K、约 1,760 订阅、累计约 $52–54 万 [转]，月收入约 $60K 平台期，官网列兄弟为联合创始人）。数字口径逐卡标注，未公开写未公开。案例总数 76 → 86，分享卡重做 86 版，首页资讯流加一条 OPC 条目宣布本批新增。</description>
+</item>
 <item>
 <title>2026-12-17 · 站点改版：新增「OPC 一人公司」页，OPC 案例与资讯与 FDE 两者结合</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#opc</link>
@@ -148,60 +155,60 @@
 <description>每日更新：今日无新案例，仅刷新招聘快照并补录一条行业动向——首页「今日快讯」新增 2026-11-28/29 招聘快照小节 [转]：open-fde.ai 招聘页快照仍为 2026-11-28（未刷新），1,703 个在招岗位 / 549 家公司，与昨日记录相同（分公司 Databricks 121、Palantir 91、Wonderful 58、OpenAI 45）；Top FDE Jobs 截至 2026-11-29 为 1,230 个在招岗位 / 477 家公司（较昨日 1,238 / 484 微降），近 7 天新增 65 个（分公司 OpenAI 85、Palantir 78、Databricks 46），美国 FDE 中位基本工资 $200K、中段 $165K–$239K（716 个带美元薪酬的岗位、330 家公司）；Kernavique「本周新出现岗位」：截至 11 月 28 日的 7 天里 13 个美国岗位首次出现、7 家雇主，新岗亮点为 Intercom 高级总监级前沿部署工程 $350,000–$390,000（11 月 27 日）、Intercom 前沿部署工程师 $180,000–$237,000（11 月 25 日）、Datadog 实施服务前沿部署工程经理 $180,000–$240,000（11 月 24 日），其 11 月市场报告本身仍为 11 月 28 日读数 299 岗 / 65 家雇主、与昨日记录相同；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录）；三站口径不同（open-fde.ai 含相邻头衔、全球，Kernavique 仅美国、标题含 forward deployed），数字不可混比。「FDE 真实案例」一步的行业动向补录一条 [转]（2026-11-16）：英国政府决定不触发 2027 年提前终止条款，Palantir 承建的 NHS 联邦数据平台（FDP）合同延至 2029 年 3 月（合同最高 £330m、2023 年授予；替代平台采购 2027 年下半年启动、约 18 个月；BBC、The Register、Guardian 多家报道说法一致）。本周回顾：本周（11 月 23–29 日）新增 Richpanel、Carvana、iFood、Clay 四个官方案例，案例总数 51 → 55，分享卡已更新为 55 案例版，头条现为 iFood；每日招聘快照持续更新，open-fde.ai 1,703 岗、Top FDE Jobs 1,230 岗。今日头条仍为 iFood，案例总数仍 55，未改动案例库与任何计数文案</description>
 </item>
 <item>
-<title>2026-11-28 · 每日更新：今日无新案例，仅刷新招聘快照</title>
+<title>2026-11-28 · 每日更新：无新案例，新增 11 月 27/28 日招聘快照（open-fde.ai 1,703/549、Top FDE Jobs 1,238/484、Kernavique 299 个美国岗位），今日头条仍为 iFood，案例仍 55</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-28-204</guid>
+<guid isPermaLink="false">fde-2026-11-28-693</guid>
 <pubDate>Sat, 28 Nov 2026 09:09:00 +0800</pubDate>
-<description>每日更新：今日无新案例（OpenAI 客户故事列表、Anthropic 客户列表、OpenAI 博客、Palantir 博客均无 11 月 27 日后新内容），仅刷新招聘快照——首页「今日快讯」新增 2026-11-27/28 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-11-27，1,703 个在招岗位 / 549 家公司（前一日 1,707 / 551）；Top FDE Jobs 截至 2026-11-28 为 1,238 个在招岗位 / 484 家公司（前一日 1,226 / 476），近 7 天新增 63 个；Kernavique 11 月市场报告更新至 2026-11-27 读数：299 个美国岗位 / 65 家雇主（前一日 297），技能词 Python 205、AI 智能体 170、评测 134 居前，本月新出现 16 个岗位；Glassdoor Palantir FDE 面试信号无新变化。今日头条仍为 iFood，案例总数仍 55</description>
+<description>每日更新：今日无新案例（OpenAI 客户故事最新仍为 11 月 24 日的 iFood、Clay、Intentful，Anthropic 官方案例页无新故事，OpenAI 官网博客最新仍为 11 月 24 日两篇科学文章、与 FDE 部署无关，Palantir 官方博客无新博文），仅刷新招聘快照——首页「今日快讯」新增 2026-11-27/28 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-11-27，1,703 个在招岗位 / 549 家公司（较 11 月 26 日快照 1,707 / 551 微降；分公司 Databricks 121、Palantir 91、Wonderful 58、OpenAI 45；Databricks 2026-11-27 新发 Deployment Strategist 与 Staff Forward Deployment Strategist 岗；OpenAI 2026-11-23 新发都柏林 FDE 岗；该站口径更宽、含相邻头衔、全球，不可与 Top FDE Jobs 混比）；Top FDE Jobs 截至 2026-11-28 为 1,238 个在招岗位 / 484 家公司（较 11 月 27 日 1,226 / 476 微增），近 7 天新增 63 个（分公司 OpenAI 85、Palantir 78、Databricks 46），美国 FDE 中位基本工资 $200K、中段 $165K–$239K；Kernavique 11 月市场报告更新至 2026-11-27 读数：299 个美国岗位 / 65 家雇主（较 11 月 26 日读数 297 微增），260 个公布薪酬带（最低 $93,000、最高 $445,000），分公司 Databricks 64、Palantir 51、OpenAI 21，技能词 Python 205、AI 智能体 170、API 135、评测 134 居前，64 个岗位提到安全许可，本月新出现 16 个岗位（仅计美国、标题含 forward deployed 的岗位，口径与上面两站不同、不可混比）；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录）。今日头条仍为 iFood，案例总数仍 55，未改动案例库与任何计数文案</description>
 </item>
 <item>
-<title>2026-11-27 · 每日更新：今日无新案例，新增招聘快照与 Kernavique 市场报告</title>
+<title>2026-11-27 · 每日更新：无新案例，新增 11 月 26/27 日招聘快照（open-fde.ai 1,707/551、Top FDE Jobs 1,226/476）与新来源 Kernavique 11 月市场报告，今日头条仍为 iFood，案例仍 55</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-27-128</guid>
+<guid isPermaLink="false">fde-2026-11-27-412</guid>
 <pubDate>Fri, 27 Nov 2026 09:09:00 +0800</pubDate>
-<description>每日更新：今日无新案例（OpenAI 客户故事列表、Anthropic 客户列表、OpenAI 博客、Palantir 博客均无 11 月 26 日后新内容），仅刷新招聘快照——首页「今日快讯」新增 2026-11-26/27 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-11-26，1,707 个在招岗位 / 551 家公司（前一日 1,706 / 552）；Top FDE Jobs 截至 2026-11-27 为 1,226 个在招岗位 / 476 家公司（前一日 1,217 / 477），近 7 天新增 51 个；首次收录新来源 Kernavique 11 月市场报告：297 个美国岗位 / 65 家雇主，技能词 Python 204、AI 智能体 168、评测 134，本周新出现 14 岗；TimoScout 窄口径对照 52 岗 / 36 家雇主、中位 $208,500；Glassdoor Palantir FDE 面试信号无新变化。今日头条仍为 iFood，案例总数仍 55</description>
+<description>每日更新：无新案例，仅刷新招聘快照——首页「今日快讯」新增 2026-11-26/27 招聘快照 [转]：open-fde.ai 快照更新于 2026-11-26，1,707 个在招岗位 / 551 家公司（11 月 25 日快照为 1,706 / 552，微增；分公司 Databricks 117、Palantir 91、Wonderful 58、OpenAI 45；Databricks 2026-11-26 新发 Deployment Strategist 岗，Wonderful 2026-11-26 新发 Forward Deployed Engineer 与 Deployment Strategist 岗；该站口径更宽、含 Deployment Strategist 等相邻头衔，不可与 Top FDE Jobs 混比）；Top FDE Jobs 截至 2026-11-27 为 1,226 个在招岗位 / 476 家公司，近 7 天新增 51 个（11 月 26 日为 1,217 / 477、近 7 天新增 44，微增；分公司 OpenAI 85、Palantir 78、Databricks 45；美国 FDE 中位基本工资 $200K，中段 $165K–$238K，基于 715 个带美元薪酬的岗位、331 家公司）；新来源 Kernavique 11 月市场报告 [转]（2026-11-26 读数，雇主自有招聘 feed 每日读一次，仅计美国、标题含 forward deployed 的岗位，口径与上面两站不同、不可混比）：297 个在招岗位 / 65 家雇主，259 个公布了薪酬带（最低 $93,000、最高 $445,000）；分公司 Databricks 63、Palantir 51、OpenAI 21；广告里出现最多的技能词：Python 204、AI 智能体 168、API 134、评测（Evaluations）134、JavaScript 127、TypeScript 119、AWS 108；64 个岗位提到安全许可；11 月 20–26 日本周新出现 14 个岗位，包括 Databricks Forward Deployed Program Lead（$162,900–$223,950）、Snowflake 高级 FDE 应用 AI（$200,000–$287,500）、Together AI FDE 应用 AI（$270,000–$300,000）、Cognition 联邦方向 FDE（$180,000–$280,000）。另一家新追踪站 TimoScout 同日口径更窄（仅标题精确匹配 forward deployed engineer）：52 个岗位、36 家雇主，中位 $208,500，方向一致；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录）。今日头条仍为 iFood，案例总数仍 55，未改动案例库与任何计数文案</description>
 </item>
 <item>
-<title>2026-11-26 · 每日更新：今日无新案例，仅刷新招聘快照</title>
+<title>2026-11-26 · 每日更新：无新案例，仅刷新招聘快照（open-fde.ai 1,706/552、Top FDE Jobs 1,217/477），今日头条仍为 iFood，案例仍 55</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-26-935</guid>
+<guid isPermaLink="false">fde-2026-11-26-317</guid>
 <pubDate>Thu, 26 Nov 2026 09:09:00 +0800</pubDate>
-<description>每日更新：今日无新案例（OpenAI 客户故事列表最新仍为 2026-11-24 的 iFood / Clay / Intentful，Anthropic 客户列表无新故事，OpenAI 博客最新仍为 2026-11-24 两篇科学文章，Palantir 官方博客无新文章），仅刷新招聘快照——首页「今日快讯」新增 2026-11-26 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-11-25，1,706 个在招岗位 / 552 家公司（前一日 1,697 / 555；Databricks 2026-11-23 新发 Forward Deployed Program Lead 岗）；Top FDE Jobs 截至 2026-11-26 为 1,217 个在招岗位 / 477 家公司（前一日 1,211 / 472），近 7 天新增 44 个；Glassdoor Palantir FDE 面试信号无新变化。今日头条仍为 iFood，案例总数仍 55</description>
+<description>每日更新：今日无新案例（OpenAI 客户故事列表最新仍为 2026-11-24 的 iFood / Clay / Intentful，Anthropic 客户列表无新故事，OpenAI 博客最新仍为 2026-11-24 两篇科学文章，Palantir 官方博客无新文章），仅刷新招聘快照——首页「今日快讯」新增 2026-11-26 招聘快照小节 [转]：open-fde.ai 快照更新于 2026-11-25，1,706 个在招岗位 / 552 家公司（前一日快照为 1,697 / 555；分公司 Databricks 115、Palantir 91、Wonderful 58、OpenAI 45；Databricks 2026-11-23 新发 Forward Deployed Program Lead 岗；该站口径更宽、含 Deployment Strategist 等相邻头衔，不可与 Top FDE Jobs 混比）；Top FDE Jobs 截至 2026-11-26 为 1,217 个在招岗位 / 477 家公司（前一日 1,211 / 472），近 7 天新增 44 个（分公司 OpenAI 84、Palantir 78、Databricks 45）；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录）。今日头条仍为 iFood，案例总数仍 55，未改动案例库与任何计数文案</description>
 </item>
 <item>
-<title>2026-11-25 · 每日更新：① 「FDE 真实案例」一步新增 3 个官方案例</title>
+<title>2026-11-25 · 每日更新：新增 3 个官方案例 Carvana、iFood、Clay，今日头条换为 iFood，今日快讯新增 2026-11-25 招聘快照</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-25-460</guid>
+<guid isPermaLink="false">fde-2026-11-25-866</guid>
 <pubDate>Wed, 25 Nov 2026 09:09:00 +0800</pubDate>
-<description>每日更新：① 「FDE 真实案例」一步新增 3 个官方案例——Carvana（Anthropic 官方案例，补录：生产告警进 Slack 后 Claude Tag 自动调查根因、定位负责团队、输出根因分析，工程师可在同一线程让它开 PR；替代了自研的两代 Slack 机器人；零售科学频道告警量下降 56%，批发平台团队拿到答案的速度提升 65%）、iFood（OpenAI 客户故事，2026-11-24：巴西外卖平台自建 Remote Agents Platform，把编码智能体做成内部 API，覆盖 15,000+ 代码仓库；已完成 25,000+ 任务、消耗 270 亿+ tokens、平均每次运行 US$0.04）、Clay（OpenAI 客户故事，2026-11-24：销售智能平台把获客工作流带进 Codex 与 ChatGPT 插件；效果数字未公开），全部数字均为厂商 / 客户自述、未经独立审计。② 今日头条换为 iFood（2026-11-24 最新 OpenAI 客户故事）。③ 今日快讯新增 2026-11-25 招聘快照小节 [转]：open-fde.ai 1,697 个在招岗位 / 555 家公司（快照仍为 11 月 24 日）；Top FDE Jobs（topfdejobs.com）实时 1,211 / 472，本周新增 48；Glassdoor 面试信号无新变化。④ 首页及全站案例计数 52 → 55</description>
+<description>每日更新：① 「FDE 真实案例」一步新增 3 个官方案例——Carvana（Anthropic 官方案例，本次为补录：生产告警进 Slack 后，Claude Tag 自动调查根因、定位负责团队、按团队指定格式输出根因分析，工程师可直接在同一线程里让它开 PR、经人工审核后上线；替代了 Carvana 自研的两代 Slack 机器人；按团队做权限隔离——scoped identities + bundles，各团队只看到自己权限内的数据仓库切片；每小时巡检流水线与特性开关，自动发起修复；零售科学频道告警量下降 56%——通过解决重复根因、而非反复清掉同一告警，批发平台团队拿到答案的速度提升 65%——Tag 自查工单、构建历史与代码；页面本身未标注发布日期，本站按第三方目录 2026-11-11 首次收录时间收录，此前几轮未发现该页）、iFood（OpenAI 官方客户故事，2026-11-24：巴西外卖平台自建 Remote Agents Platform，把编码智能体做成内部 API——团队调 REST API 下发任务、远程沙箱里跑 GPT-5.6 Luna、执行结果以 merge request 返回，覆盖 15,000+ 代码仓库；确定性步骤——clone 仓库、导入 skills、建分支、发 PR——与智能体执行组合，用 Structured Outputs 按预定义契约验收每次运行结果，成功或失败都有结构化返回；首个大用户是内部安全平台，扫描 15,000 个仓库的易受攻击依赖并尝试修复；已完成 25,000+ 任务、消耗 270 亿+ tokens、平均每次运行 US$0.04，迁移后内部安全平台的修复准确率与修复漏洞数均翻倍以上；FDE 视角：瓶颈常在运行时而非用例、单次运行成本是架构决策、异步执行才是真正的生产力收益）、Clay（OpenAI 官方客户故事，2026-11-24：销售智能平台把 go-to-market 工作流带进 Codex 与 ChatGPT 插件——在 Codex 里创建并运行获客 play、在 ChatGPT 里查客户数据做账户与交易研究；模型按任务分层，GPT-6 Sol 为主、GPT-6 Astra 处理更难任务、GPT-6 Luna 负责成本敏感任务；Clay 负责人用 GPT-6 Astra 写代码、加测试、跑测试并把结果上传 PR；效果数字未公开，属产品集成故事、工程部署分量弱于 iFood），全部数字均为厂商 / 客户自述、未经独立审计。② 首页资讯流新增上述 3 条案例条目，今日头条换为 iFood（2026-11-24 最新 OpenAI 客户故事，内部智能体平台规模化落地），替换 Richpanel。③ 今日快讯新增 2026-11-25 招聘快照小节 [转]：open-fde.ai 快照仍为 2026-11-24（今日未刷新）1,697 个在招岗位 / 555 家公司（较昨日记录的 1,704 / 558 微降；分公司 Databricks 114、Palantir 91、Wonderful 58、OpenAI 45；口径更宽、含 Deployment Strategist 等相邻头衔，不覆盖 Workday 等招聘系统，不可与其他统计混比）；Top FDE Jobs（topfdejobs.com，今日实时读取）1,211 个在招岗位 / 472 家公司、本周新增 48 个（分公司 OpenAI 82、Palantir 78、Databricks 45、Anthropic 25；按资历 Entry 86、Mid 478、Senior 647；该站原 awesomeclaude.ai 卡片链接已返回 404，数据现以 topfdejobs.com 为准，其统计口径与 open-fde.ai 不同、不可混比；页面未标注具体快照日期，只有「本周新增」等相对表述）；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录；10 月伦敦候选人报告流程与既有记录一致，HackerRank 3 题 60 分钟）。④ 首页及全站案例计数 52 → 55（FDE 案例卡片 45 → 48 张，新案例同步进入每日轮换池与案例库）；分享卡 og-card.png 图面仍印「52 个案例」本次不重做，站内嵌卡图的 alt 文案已同步改为 55 个案例</description>
 </item>
 <item>
-<title>2026-11-24 · 每日更新：① 「FDE 真实案例」一步新增 1 个官方案例</title>
+<title>2026-11-24 · 每日更新：新增官方案例 Richpanel，今日头条换为 Richpanel，今日快讯新增 2026-11-24 招聘快照</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-24-802</guid>
+<guid isPermaLink="false">fde-2026-11-24-524</guid>
 <pubDate>Tue, 24 Nov 2026 09:09:00 +0800</pubDate>
-<description>每日更新：① 「FDE 真实案例」一步新增 1 个官方案例——Richpanel（电商 AI 客服：用「Boss AI」为每个客户搭建客服智能体所需的工具与流程；搭建侧用 GPT-6 Astra 与 GPT-6.1 Sol，前线客服智能体用 GPT-6 Luna；承诺 30 天内实现 50% 客服自动化、否则退款，过去六个月约 300 次部署均兑现该承诺；称 AI 客户满意度超过人类客服，但未给出具体数值），全部数字均为 OpenAI / Richpanel 自述、未经独立审计。② 今日头条换为 Richpanel（2026-11-23 最新 OpenAI 客户故事）。③ 今日快讯新增 2026-11-24 招聘快照小节 [转]：open-fde.ai 1,704 个在招岗位 / 558 家公司（较 11 月 22 日的 1,722 / 562 略降；分公司 Databricks 115、Palantir 92、Wonderful 58、OpenAI 44；Wonderful 2026-11-23 新发 FDE 岗）；Top FDE Jobs 1,219 / 473（较 11 月 19 日微增）；Glassdoor 面试信号无新变化。④ 首页及全站案例计数 51 → 52</description>
+<description>每日更新：① 「FDE 真实案例」一步新增 1 个官方案例——Richpanel（电商 AI 客服：用「Boss AI」——客户称之为 AI 版随行部署工程师——为每个客户搭建客服智能体所需的工具与流程，提问、解读订单 / 配送 / 客户数据、搭建工具与流程；搭建侧用 GPT-6 Astra 与 GPT-6.1 Sol（优先准确性），前线客服智能体用 GPT-6 Luna 处理数十万次量级对话（成本优先），按任务在数百次模拟中选模型；承诺 30 天内实现 50% 客服自动化、否则退款，截至 2026 年 10 月采访时过去六个月约 300 次部署均兑现该承诺；称 AI 客户满意度超过人类客服，但未给出具体满意度数值），全部数字均为 OpenAI / Richpanel 自述、未经独立审计。② 首页资讯流新增 Richpanel 案例条目，今日头条换为 Richpanel（2026-11-23 最新 OpenAI 客户故事），替换 Hebbia。③ 今日快讯新增 2026-11-24 招聘快照小节 [转]：open-fde.ai（FDE Academy）2026-11-24 快照 1,704 个在招岗位 / 558 家公司（较 11 月 22 日的 1,722 / 562 略降；分公司 Databricks 115、Palantir 92、Wonderful 58、OpenAI 44；Wonderful 2026-11-23 新发 FDE 岗、Databricks 2026-11-19/20 新发多个岗；该快照口径较宽、含 Deployment Strategist 等相邻头衔，不可与 FreshTalent / Top FDE Jobs 混比）；Top FDE Jobs 1,219 个在招岗位 / 473 家公司（较 2026-11-19 的 1,208 / 461 微增）；Glassdoor Palantir FDE 面试信号无新变化（难度仍 3.4/5、61% 正面、平均约 28 天、151 条记录）。④ 首页及全站案例计数 51 → 52（FDE 案例卡片 44 → 45 张，新案例同步进入每日轮换池与案例库）</description>
 </item>
 <item>
-<title>2026-11-23 · 站点改版（非检索轮）：新增「推荐书单与资源」页</title>
+<title>2026-11-23 · 站点改版（非检索轮）：新增「推荐书单与资源」页（全站第 23 页，归入「实战与作品集」组与「方法与工具」…</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-23-714</guid>
-<pubDate>Mon, 23 Nov 2026 14:13:00 +0800</pubDate>
-<description>站点改版（非检索轮）：新增「推荐书单与资源」页（全站第 23 页，归入「实战与作品集」组与「方法与工具」栏目）——① 免费全文与开放文档 6 条：范冰《前线部署工程师（FDE）指南》（作者授权免费公开、非商业分享注明出处，只放 GitHub 原仓库、授权在线阅读与官网链接，并转述其附录 A 交付指标体系要点：TTV、PoC 转化率、NRR、定制递减率）、《FDE 蓝皮书》PDF、《FDE 白皮书》V2.7、求智启新白皮书 PDF、Fieldwork《The FDE Handbook》（英文免费）、真实智元 12 周课纲；② 商业出版 2 本只引用目录与框架：邴越《FDE 前线部署工程师》（清华大学出版社 2026-11，定价 119 元，12 章目录引用并逐章标注可借鉴处）、O'Reilly《The Forward Deployed Engineer》抢先版（另附 10 小时视频课）；③ 每条都写清一句话内容、目录 / 看点、许可状态与站内对应页，未见明确转载许可的一律只放链接、不搬文件，商业书正文不收录；④ 入口同步：学习路径索引、首页常用入口、「学习资料」页互链、栏目归属、逐页描述与全局搜索自动纳入，全站计数 22 → 23 页</description>
-</item>
-<item>
-<title>2026-11-23 · 每日更新：① 今日快讯新增 2026-11-22 招聘快照</title>
-<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-23-631</guid>
+<guid isPermaLink="false">fde-2026-11-23-628</guid>
 <pubDate>Mon, 23 Nov 2026 09:09:00 +0800</pubDate>
-<description>每日更新：① 今日快讯新增 2026-11-22 招聘快照 [转]——open-fde.ai（FDE Academy）2026 年 11 月 22 日核查：1,722 个在招岗位、562 家公司，口径更宽（含 Deployment Strategist 等相邻头衔），不可与 FreshTalent / Top FDE Jobs 混比；分公司 Databricks 115、Palantir 94、Wonderful 58、OpenAI 43；同条附 A10X FDE Index 2026-11-16 快照 [转]（723 岗位/115 家公司、11 月需求持平、美国中位基本工资带 $180K–$278K）与 Glassdoor 面试信号无新变化一句。② 无新案例，今日头条仍为 Hebbia，案例总数仍 51</description>
+<description>站点改版（非检索轮）：新增「推荐书单与资源」页（全站第 23 页，归入「实战与作品集」组与「方法与工具」栏目）——① 免费全文与开放文档 6 条：范冰《前线部署工程师（FDE）指南》（作者授权免费公开、非商业分享注明出处，本站只放 GitHub 原仓库、授权在线阅读与官网链接，并转述其附录 A 交付指标体系要点：TTV、PoC 转化率、NRR、定制递减率）、《FDE 蓝皮书》PDF、《FDE 白皮书》V2.7（zlbigger，每周动态维护）、求智启新《FDE 企业 AI 前线部署工程师白皮书（2026）》PDF、Fieldwork《The FDE Handbook》（英文免费）、真实智元 12 周课纲（33 章 9 篇、16 道考核题与评分标准公开）；② 商业出版 2 本只引用目录与框架：邴越《FDE 前线部署工程师：企业 AI 转型与智能体工程化交付》（清华大学出版社 2026-11，定价 119 元，12 章目录引用并逐章标注可借鉴处）、Paden Gayle《The Forward Deployed Engineer》（O'Reilly 抢先版，另附 10 小时视频课）；③ 每条都写清一句话内容、目录 / 看点、许可状态与站内对应页，未见明确转载许可的一律只放链接、不搬文件，商业书正文不收录；④ 入口同步：学习路径索引、首页常用入口、「学习资料」页互链、栏目归属、逐页描述与全局搜索自动纳入，全站计数 22 → 23 页。其余页面</description>
+</item>
+<item>
+<title>2026-11-23 · 每日更新：无新案例，今日快讯新增 2026-11-22 招聘快照（open-fde.ai 与 A10X 两套口径）</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-11-23-231</guid>
+<pubDate>Mon, 23 Nov 2026 09:09:00 +0800</pubDate>
+<description>每日更新：本次无新案例，只加招聘快照——首页「今日快讯」新增一条 2026-11-22 招聘快照小节 [转]：① open-fde.ai（FDE Academy）2026-11-22 核查快照 1,722 个在招岗位 / 562 家公司；口径为自动扫描 840 家公司的 Greenhouse / Lever / Ashby 公开招聘板，标题含 Forward Deployed、FDE、Deployment Strategist、Special Projects Engineer 或 AI Deployment Engineer 的岗位都计入，因此口径比 FreshTalent、Top FDE Jobs 更宽，数字不可与它们混比；分公司 Databricks 115、Palantir 94、Wonderful 58、OpenAI 43；Palantir 与 Wonderful 在 11 月 22 日当天都有新发布的 FDE 岗位。② 同条快讯附 A10X FDE Index 2026-11-16 快照 [转]：723 个岗位 / 115 家公司（模型逐条判定是否为真正的客户嵌入式工程，覆盖 137 家公司招聘板）；结论是 11 月需求持平而非增长（10 月 22 日以来每天在 567–624 个之间波动，11 月第二周见顶后略回落）；美国中位基本工资带 $180K–$278K（116 个公布薪资带的岗位）。③ 同条快讯末尾附面试信号：Glassdoor Palantir FDE 面试信号无新变化——难度仍 3.4/5，最新候选人报告仍为 HackerRank 3 题 60 分钟。今日头条仍为 Hebbia（2026-11-20），案例总数仍 51</description>
 </item>
 <item>
 <title>2026-11-22 · 每日更新：① 「FDE 真实案例」一步新增 4 个官方案例</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
-<guid isPermaLink="false">fde-2026-11-22-517</guid>
+<guid isPermaLink="false">fde-2026-11-22-511</guid>
 <pubDate>Sun, 22 Nov 2026 09:09:00 +0800</pubDate>
-<description>每日更新（首次每天更新）：① 「FDE 真实案例」一步新增 4 个官方案例——Hebbia（GPT-6 Astra 做投行并购尽调，引用准确率领先 13.6 个百分点）、Advantage Solutions（财务预测验证工作流从每周期约 10 小时压缩到 30 分钟以内，70,000+ 工时为预计值）、Bristol Myers Squibb（真实世界证据问题回答时间从约 2 个月缩短到约 5 分钟）、Kuken Industries（找一张备件图纸从近 1 小时缩短到平均 4.5 分钟，90% 工时减少为预计值），全部为厂商官方案例 [官]，数字均为厂商 / 客户自述、未经独立审计。② 今日头条换成 Hebbia。③ 今日快讯新增 3 行 [转]：Top FDE Jobs 2026-11-19 招聘快照（1,208 个在招岗位、461 家公司，中位薪酬约 $200K，另一统计口径、不可与招聘板实读数混比）、Glassdoor 面试信号无新变化、No Priors 2026-11-19 McGrew 谈 FDE 产品方法。④ 首页及全站案例计数 47 → 51</description>
+<description>每日更新：① 「FDE 真实案例」一步新增 4 个官方案例——Hebbia（Matrix 用 GPT-6 Astra 做投行并购尽调：引用所需来源类型的得分比受测最佳替代方案高 13.6 个百分点、99.5% 的引用摘录与问题相关、演示文稿满足 97.9% 的适用展示要求，2026 年 8–9 月预发布版本测试）、Advantage Solutions（6 万名前线员工，150 人试点扩展到数千人，财务预测验证每周期约 10 小时 → 30 分钟以内；门店合规拍照核查工具预计每年转移 70,000+ 工时为预计值、进行中，不是已实现结果）、Bristol Myers Squibb（2026 年 5 月选定 Claude Enterprise 为全公司 AI 平台，3,000+ 名开发者与数据科学家用 Claude Code，真实世界证据问题回答时间约 2 个月 → 约 5 分钟，数字源自 Anthropic 2026-10-26 S-1 文件）、Kuken Industries（70 年图纸档案做成可检索系统，找一张备件图纸近 1 小时 → 平均 4.5 分钟、为福冈工厂试验均值；预计全年图纸检索工时减少约 90% 为基于 2025 财年工作量的预计值），全部数字均为厂商 / 客户自述、未经独立审计。② 首页资讯流新增上述 4 条案例条目，今日头条换为 Hebbia；今日快讯新增招聘快照（Top FDE Jobs 2026-11-19 口径：1,208 个在招岗位 / 461 家公司，中位薪酬约 $200K，与 FreshTalent 实读口径不可混比）、面试信号（Glassdoor Palantir FDE 无新变化）与方法论信号（No Priors 播客 Bob McGrew 谈 FDE 产品方法）[转]。③ 首页及全站案例计数 47 → 51（FDE 案例卡片 40 → 44 张）</description>
 </item>
 <item>
 <title>2026-11-20 · 每周更新（周五轮）：① 「FDE 真实案例」一步新增 8 个案例</title>
