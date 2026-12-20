@@ -6,7 +6,28 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每周一案例拆解、周三方法与工具、周五招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 22:09:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-20 · 每日更新：新增 2 个官方案例 Morgan Stanley（头条，不到 5 个月建成财务 breaks 调查智能体并上生产，首月处理/调查 18,000 条）与 Qodo（AI 代码评审治理平台，每月评审数百万 PR），数字为厂商 / 客户自述、未经独立审计，案例 93 → 95；行业动向 FAA 拟单一来源与 Palantir 签 Foundry / CORES 年度续订 BPA（SAM.gov 意向通知 2026-12-16，尚非已签合同，金额与期限未公开）；刷新 2026-12-19/20 招聘快照（open-fde.ai 1,622/511、Top FDE Jobs 1,286/500、Kernavique 12 月报告 273/64、本周新岗 33 个）</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-20-morgan-stanley-qodo</guid>
+<pubDate>Sun, 20 Dec 2026 09:09:00 +0800</pubDate>
+<description>2026-12-20</description>
+</item>
+<item>
+<title>2026-12-19 · 每日更新：新增 6 个 Anthropic 官方案例（T-Mobile 头条、TAMKO、World Wide Technology、Canto、Magnific、Runway；官方案例页未标注发布日期，数字为厂商 / 客户自述、未经独立审计），案例 87 → 93；刷新 2026-12-18/19 招聘快照（open-fde.ai 1,634/516、Top FDE Jobs 1,280/497、Kernavique 12 月报告 276/64、本周新岗 41 个）；本周回顾案例 63 → 93</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-19-anthropic-6</guid>
+<pubDate>Sat, 19 Dec 2026 09:09:00 +0800</pubDate>
+<description>2026-12-19</description>
+</item>
+<item>
+<title>2026-12-18 · 每日更新：新增官方案例 PerfectTed（约 90 人抹茶品牌把 AI 嵌进活动采样与日常运营，称自动化返还约 600 小时，OpenAI / PerfectTed 自述、未经独立审计），今日头条仍为 Deutsche Telekom，案例 86 → 87；刷新 2026-12-17/18 招聘快照（open-fde.ai 1,616/512、Top FDE Jobs 1,276/499、Kernavique 12 月市场报告 12 月 17 日读数 280/64、本周新岗 45 个）</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-18-perfectted</guid>
+<pubDate>Fri, 18 Dec 2026 09:09:00 +0800</pubDate>
+<description>每日更新：① 新增 1 个官方案例，排在 Brex 之后，进入资讯流（普通条目）、案例库与轮换池——PerfectTed [官]（OpenAI 客户故事，2026-12-17：英国抹茶品牌约 90 人，产品进 50,000+ 销售点、50+ 国家，称 2026 年底 ARR 有望达 1 亿美元（目标值、非已实现）；设 Head of AI 与应用 AI 工程师，新人入职先用技术解决一个真实业务问题，每日 tech office hours、每周 automation champions 分享会，champions 网络覆盖组织 10%；实验被他人依赖后由 AI 团队做安全、可靠性与文档化；应用 AI 工程师用 OpenAI API 建活动采样申请表单 + 智能体（收集信息、推荐支持哪些活动 / 发什么产品 / 发多少，人复核拍板），再用 Codex 把已批准申请连到仓储物流工具，称整体自动化为活动工作返还约 600 小时；2026 年至今 ChatGPT 交互 84,000+ 次、1–11 月用量翻倍以上，营销活动拍摄计划最多 100 张视觉 mock-up，产品概念由手绘草图转供应商可用技术图；效果数字均为 OpenAI / PerfectTed 自述、未经独立审计，自动化投入成本、600 小时测算口径、ARR 实际达成情况均未公开）；今日头条不变，仍为 Deutsche Telekom。② 今日快讯新增 2026-12-17/18 招聘快照 [转]：open-fde.ai 快照核查于 12 月 16 日，1,616 个在招岗位 / 512 家公司（同一快照日读数较昨日记录的 1,623 / 516 有修正；Palantir 90、Databricks 80、Wonderful 55、OpenAI 46；口径含 Deployment Strategist 等相邻头衔、不覆盖 Workday 等系统）；Top FDE Jobs 截至 12 月 17 日 1,276 个 / 499 家，近 7 天新增 70 个（Palantir 83、OpenAI 75、Databricks 42、Deloitte 30、Scale AI 26；美国中位基本工资 $200K、中段 $166K–$240K，707 个带美元薪酬岗位 / 328 家，基本工资、不含股权奖金；旧金山湾区 332、纽约 328、华盛顿特区 113、伦敦 106、芝加哥 65；现场 582、混合 494、远程 200）；Kernavique 12 月市场报告更新至 12 月 17 日读数（当月进行中读数）280 个美国岗位 / 64 家雇主，245 个公布薪酬带（最低 $93,000、最高 $445,000）、本月新出现 64 个岗位，招得最多 Palantir 47、Databricks 28、Anduril 21、OpenAI 21，技能词 Python 177、AI 智能体 144、评测 109、API 106、LLM 104、JavaScript 93、TypeScript 87、AWS 76、Java 67，65 个岗位提到安全许可，纽约 118、旧金山湾区 106；Kernavique 本周新岗 7 天 45 个岗位 / 16 家雇主，12 月 17 日新增 3 个（Databricks FDE（传媒娱乐与游戏）$152,900–$210,155、Databricks 高级 FDE（金融服务，纽约）$182,000–$250,208、OpenAI 前沿部署工程经理（纽约）$302,000–$385,000），薪资为雇主广告原文范围、未独立核实；Glassdoor 面试信号无实质变化（难度 3.4/5、正面 60%、平均约 28 天、153 条记录）；各站口径不同、数字不可混比。案例总数 86 → 87（FDE / PDE 70 → 71 + OPC 16）。来源：OpenAI 客户故事 PerfectTed https://openai.com/business/customer-stories/perfectted/ [官]；open-fde.ai 岗位页 https://open-fde.ai/jobs/ 、Top FDE Jobs https://topfdejobs.com/ 、Kernavique 12 月市场报告 https://kernavique.com/forward-deployed-engineer-market-report/2026-12 、Kernavique 本周新岗 https://kernavique.com/forward-deployed-engineer-jobs/new [转]；面试信号 Glassdoor [转]。</description>
+</item>
 <item>
 <title>2026-12-17 · 站点更名「FDE × OPC 转型站」+ OPC 案例新增 10 个（6 → 16），案例总数 76 → 86</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#opc</link>
