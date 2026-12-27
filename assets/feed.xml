@@ -6,7 +6,14 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-27 · 每日更新：OPC 资讯北京丰台 OPC 十六条与第二批生态友好社区授牌 [转]（社区自述，官方原文未找到，金额为社区转述）；招聘盘点 FourWeekMBA 42 家公司 322 个 FDE 岗 [转]；今日快讯新增 2026-12-26/27 招聘快照 [转]（Top FDE Jobs 1,324/533、open-fde.ai 1,594/507、Kernavique 本周新岗 11/8）；无新案例，案例仍 95，今日头条仍为上海 OPC 实施意见 [官]</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-27-fengtai-opc</guid>
+<pubDate>Sun, 27 Dec 2026 09:09:00 +0800</pubDate>
+<description>每日更新：今日无新客户案例，案例总数仍 95（FDE / PDE 79 + OPC 16），今日头条不变、仍为 2026-12-25 上海 OPC 实施意见 [官]。① 北京丰台 OPC [转]：据创享独角兽 OPC 社区 2026-12-26 自述，12 月 25 日丰台五部门联合印发《丰台区支持人工智能 OPC 创新发展若干措施（2026—2028 年）》共十六条、有效期两年，社区转述要点含社区免费空间与供需对接按综合质效最高支持 50 万元、词元券/算力券按实际用量补一半且每社区每年最高 200 万元、企业开放订单做出可复制案例最高 100 万元、工位注册与 OPC 专窗、住房 7 天免费入住等；12 月 26 日第二批丰台区 OPC 生态友好社区授牌；本站未找到政策官方原文，金额与口径为社区转述、待官方原文核对，入驻总数/订单金额/经营效果未公开。来源 https://www.cxdjs.com/article/56.html 。② FourWeekMBA 盘点 [转]：fde.me 2026-12-26 转述其对 42 家公司公开招聘板的扫描，标题含 forward deployed 的在招岗 322 个，Palantir 68/315、Databricks 61、OpenAI 41/878、Anthropic 等各 11；刊登薪资为广告范围、未独立核实，口径与站内其他招聘站不同、不可混比。来源 https://fde.me/news/fourweekmba-1-in-5-open-palantir-roles-is-forward-deployed-c-8bbdf7 。③ 招聘快照 [转]：Top FDE Jobs 截至 2026-12-27 共 1,324 岗/533 家、近 7 天新增 56；open-fde.ai 快照核查于 2026-12-26、1,594 岗/507 家；Kernavique 本周新岗 7 天至 2026-12-26 共 11 岗/8 家雇主；官方客户故事无新增；各站口径不同、不可混比。下一次定期更新 2026-12-28（周一）。</description>
+</item>
 <item>
 <title>2026-12-26 · 每日更新：OPC 资讯浙江湖州 OPC 社区从补贴转向订单牵引 [转]（中新网 2026-12-25 报道，青来集先摸产业需求再定向对接，入驻企业总数、订单金额与经营效果未公开）；行业动向 Palantir AIPCon 12 客户结果汇总表 [转]（Foundry News 2026-12-24 汇总、活动 2026-12-10，按运行中 / 测试中 / 计划 / 演示分级，效果数字均为客户 / 厂商自述、未经独立审计）；今日快讯新增 2026-12-25/26 招聘快照 [转]（Top FDE Jobs 1,302/522、open-fde.ai 1,619/508、Kernavique 278/63）；无新案例，案例仍 95，今日头条仍为上海 OPC 实施意见 [官]</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
