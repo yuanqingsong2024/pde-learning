@@ -6,7 +6,14 @@
 <atom:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 09:09:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:09:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-28 · 每日更新：招聘资讯三家官方招聘源 94 份 FDE 岗位描述技能词统计 [转]（出差 87、Python 81、TypeScript/JavaScript 78，RAG 为 0）；今日快讯新增 2026-12-27/28 招聘快照 [转]（Top FDE Jobs 1,331/533、open-fde.ai 1,594/507 无新快照、Kernavique 本周新岗 11/8 无新读数）；无新案例，案例仍 95，今日头条仍为上海 OPC 实施意见 [官]</title>
+<link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+<guid isPermaLink="false">fde-2026-12-28-fde-skill-words</guid>
+<pubDate>Mon, 28 Dec 2026 09:09:00 +0800</pubDate>
+<description>每日更新：今日无新客户案例，案例总数仍 95（FDE / PDE 79 + OPC 16），今日头条不变、仍为 2026-12-25 上海 OPC 实施意见 [官]。① 技能词统计 [转]：The Frontend Casebook 2026-12-27 核查 Anthropic、OpenAI、Palantir 三家公开官方招聘源，标题含 forward deployed 的工程岗 101 个、相同描述去重后 94 份（Anthropic 7、OpenAI 32、Palantir 55）；94 份中出差 87、Python 81、TypeScript 或 JavaScript 78、React/前端/全栈 68、生产 55、云 52、评测 34、原型 34、智能体 13、MCP 5、RAG 0。词出现不等于硬性要求，统计未经独立审计。来源 https://frontendcasebook.com/guides/fde/the-role-and-the-interview-loop/ 。② 招聘快照 [转]：Top FDE Jobs 截至 2026-12-27 共 1,331 岗/533 家、近 7 天新增 71，中位基本工资 $200K；open-fde.ai 快照仍为 2026-12-26 的 1,594 岗/507 家；Kernavique 本周新岗仍为 7 天至 2026-12-26 共 11 岗/8 家雇主；官方客户故事无新增；各站口径不同、不可混比。下一次定期更新 2026-12-29（周二）。</description>
+</item>
 <item>
 <title>2026-12-27 · 每日更新：OPC 资讯北京丰台 OPC 十六条与第二批生态友好社区授牌 [转]（社区自述，官方原文未找到，金额为社区转述）；招聘盘点 FourWeekMBA 42 家公司 322 个 FDE 岗 [转]；今日快讯新增 2026-12-26/27 招聘快照 [转]（Top FDE Jobs 1,324/533、open-fde.ai 1,594/507、Kernavique 本周新岗 11/8）；无新案例，案例仍 95，今日头条仍为上海 OPC 实施意见 [官]</title>
 <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
