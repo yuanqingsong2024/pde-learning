@@ -1498,6 +1498,7 @@ td{line-height:1.8;font-variant-numeric:tabular-nums}
   <div class="hp-sec-head"><div><h3><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg>常用入口</h3></div></div>
   <div class="hp-entry">
     <div class="hp-path-card"><span class="num">动手练</span><h4>Prompt 工作台</h4><p>3 条预置模板、变量填充、版本快照与 21 条用例的本地规则自检。</p><button class="btn ghost" type="button" data-goto="lab">打开工作台 →</button></div>
+    <div class="hp-path-card"><span class="num">一人公司实战 · 免费工具</span><h4>AI 交付任务书生成器</h4><p>把需求、范围、验收证据与人工确认点整理成 Markdown 草稿。原创模拟案例，无需登录或上传数据。</p><p><a href="tools/ai-task-brief.html">生成任务书 →</a></p></div>
     <div class="hp-path-card"><span class="num">产出物</span><h4>作品集 · 6 个项目</h4><p>从 RAG 问答到提示治理平台，每个项目一页完整方案：指标、架构、评测与验收清单。</p><button class="btn ghost" type="button" data-goto="portfolio">看作品集 →</button></div>
     <div class="hp-path-card"><span class="num">内容平台</span><h4>栏目 · 系列与标签</h4><p>按栏目、系列与标签重新组织全部内容：案例编成系列连续读，标签横切厂商、行业与场景，还有一张更新日历。</p><button class="btn ghost" type="button" data-goto="columns">打开栏目页 →</button></div>
     <div class="hp-path-card"><span class="num">先看全貌</span><h4>总览：FDE 是什么</h4><p>岗位定义、你最缺的三块、PDE 与 FDE 的分工——第一次来先看这一页。</p><button class="btn ghost" type="button" data-goto="overview">去总览 →</button></div>
@@ -5353,6 +5354,7 @@ LLM 调用（结构化输出 / 工具调用，超时 + 重试上限）
 <section id="lab" class="wizard-page" data-step-title="Prompt 工作台 · 动手练" data-step-short="Prompt 工作台">
   <div class="sec-head"><span class="k">实战 / Prompt 工作台</span><h2>Prompt 工作台：写模板、填变量、存版本、跑自检</h2>
   <p>这里不再只是读模板：左边选一条模板直接改（代码评审 / 需求拆解 / RAG 问答），填好 <code>{{变量}}</code> 看渲染预览，改完存成新版本、和旧版逐行对比；右边用本站已有的测试用例做<strong>本地规则自检</strong>——查的是模板本身完不完整、覆不覆盖每条用例要求的行为，<strong>不是真实模型调用</strong>，不会产生模型答案。模板、变量值和版本快照会自动保存到这台浏览器的本地存储，刷新或关掉页面再回来还在；它不跨设备、不上传。需要长期归档或换设备时，用下方「导出 JSON」把全部模板与版本存成文件，放进仓库的 <code>prompts/</code> 目录，再在另一台设备上用「导入 JSON」读回来。</p></div>
+  <p class="caveat"><b>还没写清任务？</b> 先用 <a href="tools/ai-task-brief.html">AI 交付任务书生成器</a> 整理范围、验收证据与批准边界，再回到工作台拆解与评估。</p>
   <div class="lab wb">
     <div class="wb-tabs" role="tablist" aria-label="模板切换">
       <button type="button" class="wb-tab on" data-tpl-key="review" role="tab" aria-selected="true">代码评审模板</button>

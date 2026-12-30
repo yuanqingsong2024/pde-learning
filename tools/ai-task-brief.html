@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>AI 交付任务书生成器 · FDE × OPC 转型站</title>
+<meta name="description" content="把一句需求拆成可开发、可验收、可交接的 AI 交付任务书。免费本地工具，提供原创练习案例、检查清单、Markdown 导出，不上传输入或调用模型。">
+<style>
+:root{--bg:#faf7f0;--surface:#fffdf7;--ink:#1a1712;--muted:#5d574c;--line:#d9d1bf;--accent:#9e2b1e;--teal:#33604a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#161310;--surface:#1e1a15;--ink:#ede5d3;--muted:#aaa08e;--line:#3d372b;--accent:#e0654a;--teal:#84b894;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:var(--teal);text-underline-offset:3px}h1,h2,h3{font-family:serif;line-height:1.3;margin:0 0 12px}p{margin:7px 0 16px}.wrap{max-width:1120px;padding:0 20px;margin:auto}.masthead{border-block:5px solid var(--ink);padding:15px 0;margin-bottom:30px;font-weight:700}.masthead a{color:var(--ink)}.kicker{color:var(--accent);font-weight:800;letter-spacing:.09em;font-size:14px}.intro{max-width:55rem}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:25px}.panel{min-width:0;padding:20px;border:1px solid var(--line);border-top:3px solid var(--ink);background:var(--surface)}.field{display:block;margin:14px 0}.field label{display:block;font-weight:bold;margin:0 0 5px}.hint{color:var(--muted);font-size:13px;display:block;margin:3px 0 6px}.required{font-size:12px;color:var(--accent);margin-left:5px}textarea,input{border:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--ink);font:inherit;padding:10px;width:100%}textarea{resize:vertical;min-height:84px}button{font:inherit;font-weight:700;min-height:44px;padding:7px 12px;border:1px solid var(--ink);border-radius:0;cursor:pointer;color:var(--ink);background:transparent}button.primary{background:var(--ink);color:var(--bg)}button:hover{border-color:var(--accent);text-decoration:underline}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.status{font-size:14px;font-weight:700;color:var(--teal);min-height:2em}.checklist{margin:8px 0 20px;padding-left:1.1rem;font-size:14px}.checklist li[data-present="false"]{color:var(--accent)}.checklist li[data-present="true"]{color:var(--teal)}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:12px;font:13px/1.6 ui-monospace,monospace;min-height:180px;margin:10px 0}.notes{padding:28px 0}.notes li{margin:8px 0}.subtle{font-size:14px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:20px 0 35px;margin-top:30px;font-size:14px} @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr);gap:16px}.panel{padding:14px}.wrap{padding:0 15px}.masthead{margin-bottom:20px}.buttons{gap:6px}}
+</style>
+<script src="ai-task-brief.js" defer></script>
+</head>
+<body>
+<header class="masthead"><div class="wrap"><a href="../index.html">FDE × OPC 转型站</a> / 实战工具 01</div></header>
+<main class="wrap">
+  <p class="kicker">一人公司实战 · 工具 01</p>
+  <h1>把一句需求，变成可验收的 AI 交付任务书</h1>
+  <p class="intro">在让 AI 工程助手开始编码之前，先写清范围、验收证据、限制和人工确认点。这个免费工具把你的填写内容整理成 Markdown，可交给工程助手或团队协作；不会替你推断需求，不会自动执行任务。</p>
+  <p class="subtle">无需注册 · 不调用 AI 模型 · 不存储、不上传填写内容；刷新页面将清空。导出的文档请自行妥善保存，不要填写凭据或客户隐私。</p>
+  <noscript><p>此工具需要 JavaScript 才能生成预览。也可以阅读 <a href="../docs/ai-delivery-brief-case.md">原创练习案例</a> 使用纯文本模板。</p></noscript>
+  <div class="grid">
+    <section class="panel" aria-labelledby="input-heading">
+      <h2 id="input-heading">01 / 填写任务边界</h2>
+      <form id="brief-form" autocomplete="off">
+        <div class="buttons"><button type="button" id="sample">载入练习案例</button><button type="button" id="clear">清空表单</button></div>
+        <div class="field"><label for="title">任务名称<span class="required">必填</span></label><input id="title" maxlength="120" placeholder="例如：为个人笔记增加 Markdown 导出"></div>
+        <div class="field"><label for="goal">问题与目标<span class="required">必填</span></label><span class="hint">谁有什么问题？完成后能看到什么变化？</span><textarea id="goal" maxlength="4000"></textarea></div>
+        <div class="field"><label for="scope">本轮范围<span class="required">必填</span></label><span class="hint">每行一个可交付项。不是想法清单。</span><textarea id="scope" maxlength="4000"></textarea></div>
+        <div class="field"><label for="nonScope">明确不做<span class="required">必填</span></label><span class="hint">防止 AI 擅自扩张范围，例如暂不加登录、同步或收费。</span><textarea id="nonScope" maxlength="4000"></textarea></div>
+        <div class="field"><label for="constraints">已有条件、限制</label><span class="hint">技术栈、已有入口、数据来源、时间与预算上限。未知的条件不要假定。</span><textarea id="constraints" maxlength="4000"></textarea></div>
+        <div class="field"><label for="acceptance">验收标准<span class="required">必填</span></label><span class="hint">每行一条，建议写「给定…当…则…」，包括正常与异常场景。</span><textarea id="acceptance" maxlength="4000"></textarea></div>
+        <div class="field"><label for="evidence">验收证据<span class="required">必填</span></label><span class="hint">用什么命令、页面操作、测试报告或输出文件复现。</span><textarea id="evidence" maxlength="4000"></textarea></div>
+        <div class="field"><label for="questions">待确认项、依赖和风险</label><span class="hint">例如兼容性范围未确认、依赖其他任务。未确认就写「待确认」。</span><textarea id="questions" maxlength="4000"></textarea></div>
+        <div class="field"><label for="approval">需要人工批准的动作<span class="required">必填</span></label><span class="hint">例如主分支合并、正式发布、真实费用、数据迁移。不要默认为已批准。</span><textarea id="approval" maxlength="4000"></textarea></div>
+        <div class="field"><label for="rollback">回退或停止条件<span class="required">必填</span></label><span class="hint">什么情况下需要停止？怎么恢复到原来的状态？</span><textarea id="rollback" maxlength="4000"></textarea></div>
+      </form>
+    </section>
+    <section class="panel" aria-labelledby="output-heading">
+      <h2 id="output-heading">02 / 检查与导出</h2>
+      <p class="subtle">这里只检查必填信息是否为空，不评价语义、可行性或模型效果。所有生成结果都标记为待人工审阅的草稿。</p>
+      <p id="readiness" role="status" class="status"></p>
+      <ul id="checklist" class="checklist"></ul>
+      <div class="buttons"><button type="button" id="download" class="primary">下载 Markdown 草稿</button><button type="button" id="copy">复制草稿</button></div>
+      <div id="feedback" role="status" aria-live="polite" class="status"></div>
+      <h3>Markdown 预览</h3><pre id="preview" aria-label="Markdown 草稿预览"></pre>
+    </section>
+  </div>
+  <section class="notes">
+    <h2>03 / 下一步：从任务书走到真实交付</h2>
+    <ol><li>人工检查目标与范围，确认疑问；再决定是否交给工程助手拆解。</li><li>结合 <a href="../prompts/requirements-breakdown.md">需求拆解 Prompt</a> 与 <a href="../eval/requirements-breakdown-cases.md">五条评估用例</a> 检查拆解质量。</li><li>只给助手必要的仓库范围与权限；实际验证通过后再提交审阅。</li></ol>
+    <p><a href="../docs/ai-delivery-brief-case.md">阅读练习案例与评分说明 →</a>　<a href="../index.html#lab">返回 Prompt 工作台 →</a></p>
+  </section>
+</main>
+<footer><div class="wrap">FDE × OPC 转型站 · 练习案例为原创模拟场景，不代表真实客户成效。<a href="../index.html">返回首页</a></div></footer>
+</body>
+</html>
