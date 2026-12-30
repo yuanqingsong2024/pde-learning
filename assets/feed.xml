@@ -6,7 +6,14 @@
     <ns0:link href="https://yuanqingsong2024.github.io/pde-learning/assets/feed.xml" rel="self" type="application/rss+xml" />
     <description>从全栈开发到前沿部署工程师：每天更新（约 09:09），案例拆解、方法与工具、招聘与面试，更新逐条记入日志。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:09:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:09:00 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-31 · 每日更新：宁波鄞州 OPC 支持意见征求意见 [官]（词元补助最高 100 万元、社区运营每年最高 200 万元，草案未施行）；北京海淀内容 OPC 中心启动 [转]（首批 15 位 AI 创作者签约入驻）；今日快讯新增 2026-12-30/31 招聘快照 [转]（Top FDE Jobs 1,346 岗 / 531 家、open-fde.ai 1,616 / 505、Kernavique 本周新岗 10 岗 / 7 家雇主，各站口径不同、不可混比）；无新案例，案例仍 95，头条仍为上海「模塑申城 2.0」</title>
+      <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
+      <guid isPermaLink="false">fde-2026-12-31-yinzhou-haidian-opc</guid>
+      <pubDate>Thu, 31 Dec 2026 09:09:00 +0800</pubDate>
+      <description>每日更新：今日无新客户案例，案例总数仍 95（FDE / PDE 79 + OPC 16），今日头条不变、仍为上海「模塑申城 2.0」[转]。① OPC 资讯 [官]：2026-12-30 宁波市鄞州区市场监督管理局发布《鄞州区关于支持人工智能OPC创新创业发展的若干意见（征求意见稿）》公开征求意见公告，反馈期 2026-12-30 至 2027-01-30；草案尚未正式发布施行，金额与目标均为草案表述。草案共 25 条：OPC 人员规模一般不超过 5 人；区级认定 OPC 社区单个每年最高不超过 200 万元补差奖励，公共赋能平台最高不超过 100 万元服务奖励，算力配套最高 50 万元、市区合计不超过 150 万元，通过词元统一结算平台购买词元最高不超过 100 万元补助（比例未写明），数据产品登记最高 1.5 万元，示范场景案例最高 50 万元，创业担保贷款最高 50 万元，赛事每场最高 6 万元、每年最多 5 场；申报条件由年度申报通知另行明确。来源：https://www.nbyz.gov.cn/col/col1229879109/art/2026/art_12317f3e8cf041ba9b17c595cb44649b.html 。② OPC 资讯 [转]（新京报 2026-12-30 报道，活动 2026-12-29）：北京海淀东升科技园内容 OPC 中心启动，首批 15 位 AI 创作者签约入驻，提供算力支持、商业订单对接和创业经验分享；原点杯大赛 240 多位创作者获奖；算力补贴额度、免费工位期限与订单金额未公开，数字为媒体转述、未经独立审计。来源：https://www.bjnews.com.cn/detail/1798603284129204.html 。③ 今日快讯新增 2026-12-30/31 招聘快照 [转]（各站口径不同、不可混比）：Top FDE Jobs 截至 2026-12-30 共 1,346 岗 / 531 家、近 7 天发布 31，中位基本工资 $200K；open-fde.ai 快照核查于 2026-12-29，1,616 岗 / 505 家；Kernavique 本周新岗 7 天至 2026-12-29 共 10 岗 / 7 家雇主、在招 269，12-25 至 12-29 无新首现岗；官方客户故事无新增，Glassdoor Palantir FDE 面试 3.4/5、正面 61%、平均约 31 天、210 条记录，无实质变化。来源：https://topfdejobs.com/ ；https://open-fde.ai/jobs/ ；https://kernavique.com/forward-deployed-engineer-jobs/new 。下一次定期更新 2027-01-01（周五）。</description>
+    </item>
     <item>
       <title>2026-12-30 · 每日更新：今日头条换为上海「模塑申城 2.0」[转]（明确组织 FDE 培训、OPC 梯度培育与词元工厂，2028 年数字为方案目标）；连云港公布词元券兑付进展 [官]（17 家企业过审、实际使用费用超 1534 万元，OPC 社区在支持范围内）；今日快讯新增 2026-12-29/30 招聘快照 [转]（Top FDE Jobs 1,348 岗 / 532 家、open-fde.ai 1,605 / 504、Kernavique 本周新岗 10 岗 / 7 家雇主、TimoScout 全球口径 201 岗 / 127 家雇主，各站口径不同、不可混比）；无新案例，案例仍 95</title>
       <link>https://yuanqingsong2024.github.io/pde-learning/#updates</link>
