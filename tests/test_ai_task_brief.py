@@ -96,6 +96,29 @@ class TaskBriefTest(unittest.TestCase):
                     page.wait_for_url('**/index.html#lab')
                     page.get_by_role('link', name='AI 交付任务书生成器').click()
                     page.wait_for_url('**/tools/ai-task-brief.html')
+                    # Follow the next-step link through the actual site entry and
+                    # download the reusable record at the GitHub Pages subpath.
+                    external.clear()
+                    page.get_by_role('link', name='用真实工程案例学习验收 →').click()
+                    page.wait_for_url('**/tools/ai-delivery-acceptance.html')
+                    expect(page.get_by_role('heading', level=1)).to_have_text('AI 说“完成了”，我怎么验收？')
+                    expect(page.get_by_text('历史验收基于', exact=False)).to_be_visible()
+                    self.assertEqual(page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'), True)
+                    with page.expect_download() as review_download:
+                        page.get_by_role('link', name='下载验收记录（Markdown）').click()
+                    downloaded = review_download.value
+                    self.assertEqual(downloaded.suggested_filename, 'ai-delivery-acceptance-template.md')
+                    self.assertEqual(pathlib.Path(downloaded.path()).read_bytes(),
+                                     (ROOT / 'docs' / 'ai-delivery-acceptance-template.md').read_bytes())
+                    self.assertIn('未执行', pathlib.Path(downloaded.path()).read_text())
+                    self.assertEqual(external, [])
+                    page.get_by_role('link', name='返回任务书生成器').click()
+                    page.wait_for_url('**/tools/ai-task-brief.html')
+                    self.assertIn('0/8', page.locator('#readiness').inner_text())
+                    self.assertEqual(external, [])
+                    self.assertEqual(page.evaluate('[Object.entries(localStorage).sort(), Object.entries(sessionStorage).sort()]'), storage_before)
+                    self.assertEqual(context.cookies(), cookies_before)
+                    self.assertEqual(errors, [])
                     context.close()
             browser.close()
 

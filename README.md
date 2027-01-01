@@ -49,6 +49,7 @@ java/
 
 - [AI 交付任务书生成器](tools/ai-task-brief.html)：先把范围、验收证据、人工批准和回退条件写清，导出 Markdown 草稿。仅浏览器端运行，不调用模型、不保存或上传输入；刷新会清空。
 - [配套原创模拟案例](docs/ai-delivery-brief-case.md)：一人公司如何从一句需求走到可验收的任务单，复用已有需求拆解模板及评估标准。没有宣称客户成效。
+- [真实工程复盘 02：AI 交付验收](tools/ai-delivery-acceptance.html)：从本站 PR #9、Node 和 Chromium 测试证据学习验收，含[验收记录模板](docs/ai-delivery-acceptance-template.md)。历史证据与未验证项明确分开，不宣称客户成效。
 - 静态工具从仓库根目录通过 GitHub Pages 提供；本地可启动 `python -m http.server 8000 --bind 127.0.0.1` 后访问 `/tools/ai-task-brief.html`。
 - 回归检查：`node --test tests/ai-task-brief.test.cjs`（模拟 DOM）；真实浏览器检查需要 `python -m pip install playwright==1.62.0` 和 `python -m playwright install chromium`，运行 `python tests/test_ai_task_brief.py`，覆盖主页与工作台入口、桌面与窄屏、草稿复制下载、清空刷新与无外部请求。面向 main 的 PR 使用只读 GitHub Actions 执行这些检查，不部署或发布站点。
 
